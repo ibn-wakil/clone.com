@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Clone</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+        :root {
+            --white:white;
+        }
+        .light {
+            --white:#111;
+        }
+        /*------------------------------homepage-----------------------------*/
+        @media(max-width:600px) {
+        .splash {
+            background: #111;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .splash h1 {
+            color: var(--white);
+        }
+        .main {
+            display: none ;
+        }
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+        .hero h1 {
+            color: var(--white);
+        }
+        .hero .menu {
+            color: var(--white);
+            font-size: 30px;
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo {
+            display: flex;
+            flex-direction: column;
+             background: #111;
+        }
+        .logo input {
+            width: 94%;
+            padding: 15px;
+            outline: none;
+            color: var(--white);
+            background: rgba(255,255,255,0.1);
+            margin-inline: 10px;
+            margin-bottom: 13px;
+            border-radius: 20px;
+            border: none;
+        }
+        input[placeholder="Ask Meta AI or Search"] {
+            color: white;
+        }
+        .splash h4 {
+          color: gray;
+        }
+        .splash h2 {
+          color: white;
+        }
+        .up {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          position: absolute;
+          top: 710px;
+        }
+        .fa-whatsapp {
+          font-size: 85px;
+          position: absolute;
+          left: 41.8%;
+          top: 40%;
+        }
+        }
+    </style>
+</head>
+<body>
+    <!-------------------------------------- ----homepage------------------------------------------------->
+    <div class="page active" id="homepage">
+        <div class="home">
+            <div class="splash" id="splash">
+            <h1><i class="fab fa-whatsapp"></i></h1>
+             <div class="up">
+                      <h4>from</h4>
+                      <h2>meta</h2>
+            </div>
+      </div>
+            <div class="main" id="main">
+                <div class="logo">
+                <div class="hero">
+                    <h1>WhatsApp</h1>
+                   
+                    <div class="menu">
+                       
+                        <svg width="24" height="28" viewBox="0 0 24 24" fill="none" 
+       xmlns="http://www.w3.org/2000/svg" stroke="white" stroke-width="2">
+    <path d="M4 7H7L9 4H15L17 7H20C21.1 7 22 7.9 22 9V19C22 20.1 21.1 21 20 21H4C2.9 21 2 20.1 2 19V9C2 7.9 2.9 7 4 7Z"/>
+    <circle cx="12" cy="13" r="3"/>
+  </svg>
+                         <div class="mn">&#8942;</div>
+                    </div>
+                </div>
+                <div class="input">
+                    <input type="search" placeholder="Ask Meta AI or Search">
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        setTimeout(function() {
+             document.getElementById("splash").style.display = "none";
+             document.getElementById("main").style.display = "block";
+        }, 2000);
+    </script>
+</body>
+</html>
